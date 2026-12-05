@@ -1,104 +1,52 @@
-# 👋 Hi, I'm Erdal Birinci
+# Hi, I'm Erdal Birinci 👋
 
-🚀 **GRC Manager | Senior IT Guy | IT Infrastructure | SAP BASIS Expert**
+I'm a technology professional with a background in Cybersecurity, Governance, Risk & Compliance (GRC), Information Security, and IT.
 
----
+Throughout my career, I've focused on making technology more secure, reliable, and meaningful. But my interests go beyond my professional role.
 
-## 🧠 About Me
+I'm also an independent developer, open-source enthusiast, and the creator of **Sokeri Labs & Sokeri Games** — a collection of applications, tools, and games designed to make everyday life with **Type 1 Diabetes (T1D)** a little easier.
 
-I am a results-driven IT and Cybersecurity professional with hands-on experience in securing enterprise environments, managing infrastructure, and leading technical initiatives across global organizations.
+### 💻 What I Do
 
-Currently based in Finland 🇫🇮, I work in international environments focusing on **defensive security (Blue Team)**, **cloud security**, and **IT governance** aligned with modern frameworks like **NIS2** and **ISO 27001**.
+- 🔐 **Cybersecurity & GRC:** Information Security, ISO 27001, ISO 27701, GDPR, Risk Management, and Security Governance.
+- 🛡️ **Information Security:** Security Operations, Microsoft Security ecosystem, Identity & Access Management, and Cloud Security.
+- 🚀 **Independent Development:** Building practical applications, browser tools, PWAs, and interactive experiences.
+- 🌍 **Open Source:** Creating and sharing free, privacy-first projects that solve real-world problems.
 
-I combine deep technical expertise with a business-oriented mindset to build **secure, scalable, and compliant systems**.
+### 🩸 Beyond My Professional Career — Sokeri Labs
 
----
+I believe technology should be accessible, useful, and respectful of people's privacy.
 
-## 🛡️ Core Expertise
+That's the idea behind **Sokeri Labs** — an independent project focused on creating free, open-source digital tools for people living with Type 1 Diabetes.
 
-* 🔐 Cybersecurity Operations (Blue Team)
-* 🧩 SIEM & Threat Detection (Microsoft Sentinel, Splunk)
-* ☁️ Cloud Security (Azure, AWS, GCP)
-* 🏢 IT Infrastructure & System Administration
-* 📊 IT Governance, Risk & Compliance (NIS2, ISO 27001)
-* 🚨 Incident Response & Threat Hunting
-* 🔄 DevOps & CI/CD Security
-* 🗄️ SAP BASIS Administration
+Some of the projects I've built include:
 
----
+- **SokeriPilot** – Glucose monitoring information integrated into the driving experience.
+- **SokeriExtension** – Quick access to Libre and Dexcom glucose readings from the browser toolbar.
+- **SokeriSport** – An explainable, rule-based companion for thinking through diabetes and exercise.
+- **SokeriPlate** – A local-first meal journal focused on understanding post-meal glucose patterns.
+- **SokeriReport** – A zero-cloud CGM reporting tool.
+- **SokeriQuest** – An interactive simulation of everyday life with Type 1 Diabetes.
+- **SokeriID** – An emergency medical information and offline NFC medical ID project.
 
-## ⚙️ Tech Stack
+### 🎮 Sokeri Games
 
-```bash
-Cloud        : Azure | AWS | GCP
-Security     : Microsoft Defender | Sentinel | Splunk
-Scripting    : PowerShell | Bash
-Systems      : Windows Server | Linux
-DevOps       : Docker | Git | CI/CD Pipelines
-Other        : Networking | M365 | Active Directory
-```
+I also explore the intersection of gaming, motivation, and diabetes awareness.
 
----
+My goal is to create interactive experiences that make learning about diabetes less intimidating and everyday diabetes management more engaging.
 
-## 🔍 What I’m Currently Working On
+### 🔒 My Development Philosophy
 
-* 🛡️ Strengthening enterprise security posture
-* 🔎 Building and optimizing SOC operations
-* 🧠 Implementing Zero Trust Architecture
-* ⚡ Automating security and IT processes
-* 📜 Preparing organizations for NIS2 compliance
+- Privacy first. Your data should belong to you.
+- Open source whenever possible.
+- No unnecessary accounts, servers, or tracking.
+- Practical solutions over unnecessary complexity.
+- Technology should solve real problems and make a positive difference.
 
----
+Most of my personal projects are built independently, driven by curiosity, experimentation, and the desire to create something useful for others.
 
-## 📚 Thought Leadership
+**My professional career is about securing technology. My personal projects are about using technology to help people.**
 
-I actively create content for IT professionals on:
+Thanks for stopping by! 👋
 
-* Cybersecurity & Blue Team strategies
-* Cloud security best practices
-* IT operations & automation
-* Governance, Risk & Compliance
-
-📝 *(Coming soon: Medium / Blog link)*
-
----
-
-## 💼 Professional Background
-
-* 🛡️ Cybersecurity Specialist (Blue Team)
-* 📊 IT Project Manager
-* 🗄️ SAP BASIS Consultant
-* 🖥️ IT Support & Infrastructure Specialist
-* ☁️ Salesforce Administrator
-
----
-
-## 📈 GitHub Stats
-
-![Erdal's GitHub stats](https://github-readme-stats.vercel.app/api?username=ErdalBirinci\&show_icons=true\&theme=radical)
-
----
-
-## 🔥 Top Skills
-
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-Expert-red)
-![Azure](https://img.shields.io/badge/Azure-Advanced-blue)
-![SIEM](https://img.shields.io/badge/SIEM-Advanced-green)
-![NIS2](https://img.shields.io/badge/NIS2-Compliance-important)
-![ISO27001](https://img.shields.io/badge/ISO27001-Experienced-informational)
-
----
-
-## 🤝 Let's Connect
-
-* 💼 LinkedIn: https://linkedin.com/in/codeforwhat
-* 🌍 Portfolio: https://grchub.eu
-* 📫 Email: erdalbirinci@gmail.com
----
-
-## ⚡ Mindset
-
-> "Security is not a product, it's a process."
-
----
-
+🌐 [Sokeri Labs](https://erdalbirinci.github.io/SokeriLabs/) · [Sokeri Games](https://erdalbirinci.github.io/SokeriGames/) · [GitHub](https://github.com/ErdalBirinci)
