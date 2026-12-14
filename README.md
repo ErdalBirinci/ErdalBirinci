@@ -9,7 +9,6 @@
   <a href="https://linkedin.com/in/codeforwhat/"><img src="https://img.shields.io/badge/LinkedIn-codeforwhat-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:erdalbirinci@gmail.com"><img src="https://img.shields.io/badge/Email-erdalbirinci@gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://grchub.eu"><img src="https://img.shields.io/badge/GRCHub-grchub.eu-14d6b0?style=flat-square" alt="GRCHub"></a>
-  <a href="https://github.com/ErdalBirinci"><img src="https://img.shields.io/badge/GitHub-45%20public%20repos-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
