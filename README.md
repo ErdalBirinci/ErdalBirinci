@@ -201,3 +201,12 @@ NIS2 and EU AI Act readiness, and cloud security architecture.
 📧 [erdalbirinci@gmail.com](mailto:erdalbirinci@gmail.com) ·
 💼 [linkedin.com/in/codeforwhat](https://linkedin.com/in/codeforwhat/) ·
 📍 Espoo, Finland
+
+---
+
+## Intro film — 90 seconds
+
+A 90-second introduction: the path from SAP BASIS to GRC leadership, the frameworks
+I audit against, the platforms I build, and my tools for people with type 1 diabetes.
+
+🎬 **[Download the intro film (MP4, 1080p, 90 s, 21 MB)](media/erdal-birinci-intro-90s.mp4)**
