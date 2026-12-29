@@ -189,7 +189,7 @@ deterministic metabolism, IndexedDB saves).
 - **Local-first and offline-ready.** Installable tools that still work on a train.
 - **Open source where possible.** MIT licence on most of it.
 - **Small over clever.** Practical tools, plain HTML and CSS, zero dependencies where they are not needed.
-- **Accessible by default.** Keyboard paths, screen-reader labels, and axe checks on every site.
+- **Accessible by default.** Keyboard paths, screen-reader labels, and axe checks on the sites I build.
 
 ---
 
